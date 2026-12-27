@@ -1,7 +1,7 @@
 {
   "name": "StitchCraft Studio",
   "short_name": "StitchCraft",
-  "description": "Fit any knitting recipe to your own yarn, needles and gauge.",
+  "description": "Learn to knit, follow a pattern one step at a time, and make things that fit.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
